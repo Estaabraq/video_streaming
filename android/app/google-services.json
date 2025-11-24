@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "908792725072",
+    "project_id": "video-realtime-64d20",
+    "storage_bucket": "video-realtime-64d20.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:908792725072:android:4121ce565db6bfd702db55",
+        "android_client_info": {
+          "package_name": "com.example.video_streaming"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAJwUPfzGEjSVbxJWfcy-wm_PvNmzGMls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
